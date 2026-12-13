@@ -52,6 +52,7 @@ const gridPostsWithTags = await Promise.all(
 function formatDate(date: Date | null | undefined) {
 	if (!date) return null;
 	return date.toLocaleDateString("en-US", {
+		timeZone: "Europe/Prague",
 		year: "numeric",
 		month: "long",
 		day: "numeric",
