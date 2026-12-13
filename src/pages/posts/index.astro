@@ -24,6 +24,7 @@ const postsWithTags = await Promise.all(
 
 const formatDate = (date: Date) =>
 	date.toLocaleDateString("en-US", {
+		timeZone: "Europe/Prague",
 		year: "numeric",
 		month: "long",
 		day: "numeric",
