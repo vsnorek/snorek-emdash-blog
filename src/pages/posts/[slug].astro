@@ -87,6 +87,7 @@ const otherPostsWithTags = await Promise.all(
 
 const publishDate =
 	post.data.publishedAt?.toLocaleDateString("en-US", {
+		timeZone: "Europe/Prague",
 		year: "numeric",
 		month: "long",
 		day: "numeric",
